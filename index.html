@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume and portfolio of Kurelli Kalyani, Computer Science Engineering student.">
+  <title>Kurelli Kalyani | Resume</title>
+  <style>
+    :root {
+      --bg:#f4f6fb; --surface:#fff; --text:#1c2636; --muted:#657187;
+      --accent:#3158c9; --soft:#eaf0ff; --border:#e1e6ef;
+    }
+    body.dark {
+      --bg:#111827; --surface:#1c2739; --text:#eef3fb; --muted:#b8c3d5;
+      --accent:#a8bcff; --soft:#293a5d; --border:#354258;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Arial,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { width:min(960px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:5; background:var(--surface); border-bottom:1px solid var(--border); }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:14px 0; flex-wrap:wrap; }
+    .brand { color:var(--text); font-weight:800; }
+    nav { display:flex; gap:14px; flex-wrap:wrap; }
+    nav a { color:var(--muted); font-size:.9rem; }
+    button,.btn { border:0; border-radius:9px; padding:10px 14px; background:var(--accent); color:white; cursor:pointer; font-weight:700; }
+    .soft { background:var(--soft); color:var(--text); }
+    .hero { padding:56px 0 28px; }
+    .panel,.card { background:var(--surface); border:1px solid var(--border); border-radius:17px; padding:25px; }
+    .hero .panel { padding:clamp(24px,5vw,44px); }
+    .eyebrow { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:1.4px; text-transform:uppercase; }
+    h1 { font-size:clamp(2.3rem,6vw,3.8rem); line-height:1.1; margin:10px 0; }
+    h2 { font-size:1.55rem; margin:0 0 14px; }
+    h3 { font-size:1.08rem; margin:0 0 3px; }
+    .lead { color:var(--muted); max-width:760px; }
+    section { padding:17px 0; scroll-margin-top:90px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .muted { color:var(--muted); margin:3px 0 10px; font-size:.94rem; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; }
+    .tag { background:var(--soft); padding:6px 11px; border-radius:999px; font-size:.9rem; }
+    ul { padding-left:20px; margin:9px 0 0; }
+    li { margin:5px 0; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+    .contact { display:flex; flex-wrap:wrap; gap:12px 22px; }
+    footer { text-align:center; color:var(--muted); padding:32px 0; font-size:.9rem; }
+    .small { color:var(--muted); font-size:.86rem; }
+    @media(max-width:680px) { .grid { grid-template-columns:1fr; } .nav { align-items:flex-start; flex-direction:column; } }
+    @media print { header,.actions,footer { display:none; } body { background:#fff; color:#111; } .panel,.card { box-shadow:none; break-inside:avoid; } section { padding:8px 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Kurelli Kalyani</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="soft" id="themeButton" type="button">Dark mode</button>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div class="panel">
+      <div class="eyebrow">Computer Science Engineering Student</div>
+      <h1>Kurelli Kalyani</h1>
+      <p class="lead">Enthusiastic developer with strong foundations in Python programming, problem-solving, and software development. Interested in building efficient, well-documented applications, writing clean code, debugging, and continuous learning.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Contact</a>
+        <button type="button" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p>I am pursuing a B.Tech in Computer Science Engineering at Marri Laxman Reddy Institute of Technology and Management, Hyderabad. I practise coding problems and have worked on Java programming and Python-based academic projects.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Marri Laxman Reddy Institute of Technology and Management, Hyderabad</h3>
+      <p class="muted">B.Tech in Computer Science Engineering | 2023–2027 | GPA: 9.02/10.0</p>
+      <h3>SriMedha Junior College, Suryapet</h3>
+      <p class="muted">Intermediate (MPC) | 2021–2023 | GPA: 9.1/10.0</p>
+      <h3>Sahithi High School, Suryapet</h3>
+      <p class="muted">SSC | 2020–2021 | GPA: 10.0/10.0</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="card">
+      <h3>Java Programming Intern – InternPe</h3>
+      <p class="muted">Oct 2024 – Nov 2024</p>
+      <ul>
+        <li>Completed an internship focused on Java programming and application development.</li>
+        <li>Developed multiple Java-based games using core Java concepts and object-oriented programming.</li>
+        <li>Gained practical experience in debugging, testing, and problem-solving.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Stress Detection in IT Employees Using Machine Learning</h3>
+        <p class="muted">Python · Machine Learning</p>
+        <ul>
+          <li>Developed a machine learning model to identify stress levels among IT employees using relevant data.</li>
+          <li>Applied Logistic Regression, Support Vector Machine (SVM), and Random Forest algorithms for stress classification.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>AI Code Review &amp; Rewrite Agent</h3>
+        <p class="muted">Python · Generative AI</p>
+        <ul>
+          <li>Developed an AI-based code review system to identify bugs and suggest improvements in source code.</li>
+          <li>Implemented automated feedback and code rewriting to improve code readability and quality.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <div class="tags">
+        <span class="tag">Java</span><span class="tag">Python</span><span class="tag">SQL</span>
+        <span class="tag">Data Structures and Algorithms</span><span class="tag">ABAP</span>
+        <span class="tag">SAP S/4HANA Development Concepts</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="card">
+      <ul>
+        <li>SAP Certified Associate – Back-End Developer – ABAP Cloud (SAP), Sep 2026</li>
+        <li>Prompt Engineering for AI – Eduskills, Mar 2026</li>
+        <li>Network Technician Career Path – Cisco Networking Academy, Oct 2025</li>
+        <li>MePro Level 10 – Pearson (PTE), Apr 2026</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="coding">
+    <h2>Coding Platforms</h2>
+    <div class="card">
+      <ul>
+        <li>CodeChef – 500+ problems solved</li>
+        <li>GeeksforGeeks – 200+ problems solved</li>
+        <li>HackerRank – 3 badges</li>
+      </ul>
+      <p class="small">Add your public profile URLs to the contact section before publishing.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <span>Email: <a href="mailto:kurellikalyani1@gmail.com">kurellikalyani1@gmail.com</a></span>
+      <span>Phone: <a href="tel:+919346734465">+91-9346734465</a></span>
+      <span>LinkedIn: <strong>Add your profile URL</strong></span>
+      <span>GitHub: <strong>Add your profile URL</strong></span>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Kurelli Kalyani · Personal Resume Website</footer>
+
+<script>
+  const themeButton = document.getElementById("themeButton");
+  themeButton.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    themeButton.textContent = document.body.classList.contains("dark") ? "Light mode" : "Dark mode";
+  });
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
